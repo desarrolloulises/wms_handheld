@@ -2,9 +2,9 @@
 # CONFIGURACION GENERAL
 # ============================================================
 
-BASE_URL = "http://192.168.101.10:82/cedis/LOGIN"
-BASE_URL_ACCESOS = "http://192.168.102.81:5242/cedis/auth/obtener-accesos"
-BASE_URL_REASIGNACION = "http://192.168.102.81:5242/cedis/reasignacion-caja"
+BASE_URL = "http://192.168.101.10:80/cedis/LOGIN"
+BASE_URL_ACCESOS = "http://192.168.101.10:80/cedis/auth/obtener-accesos"
+BASE_URL_REASIGNACION = "http://192.168.101.10:80/cedis/reasignacion-caja"
 
 # ============================================================
 # MAPA DE RUTAS DE NIVELES/SUBNIVELES
